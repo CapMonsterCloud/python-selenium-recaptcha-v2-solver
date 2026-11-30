@@ -1,6 +1,9 @@
 # reCAPTCHA v2 Solver for Python Selenium with CapMonster Cloud
 
-A runnable **Python reCAPTCHA v2 solver** for **Selenium**: it solves the Google reCAPTCHA v2 checkbox in a Selenium WebDriver session with the official CapMonster Cloud Python SDK (`capmonstercloudclient`). Use it when Selenium tests or automation scripts stop at reCAPTCHA on forms you own or are allowed to automate.
+[![tests](https://github.com/CapMonsterCloud/python-selenium-recaptcha-v2-solver/actions/workflows/test.yml/badge.svg)](https://github.com/CapMonsterCloud/python-selenium-recaptcha-v2-solver/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+A runnable **Python reCAPTCHA v2 solver** for **Selenium**: it solves the Google reCAPTCHA v2 checkbox in a Selenium WebDriver session with the official [CapMonster Cloud](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-selenium-recaptcha-v2&utm_content=intro) Python SDK (`capmonstercloudclient`). Use it when Selenium tests or automation scripts stop at reCAPTCHA on forms you own or are allowed to automate.
 
 ## What this example does
 
@@ -15,13 +18,13 @@ Without arguments it uses the public demo page `lessons.zennolab.com`.
 
 - Python 3.9+
 - Google Chrome (Selenium Manager downloads a matching chromedriver)
-- A CapMonster Cloud API key
+- A CapMonster Cloud API key (see [Get an API key](#get-an-api-key))
 
 ## Quick start
 
 ```bash
-git clone https://github.com/CapMonsterCloud/python-selenium-recaptcha-v2-capmonster.git
-cd python-selenium-recaptcha-v2-capmonster
+git clone https://github.com/CapMonsterCloud/python-selenium-recaptcha-v2-solver.git
+cd python-selenium-recaptcha-v2-solver
 pip install -r requirements.txt
 
 export CAPMONSTER_API_KEY=your_key        # Windows: set CAPMONSTER_API_KEY=your_key
@@ -53,6 +56,10 @@ pytest -q
 | Server says the captcha is invalid | The token is older than ~120 seconds or was submitted twice. Submit right after injection. |
 | Two textareas filled, form still fails | The page has several widgets with different sitekeys. Solve the one inside the form you submit. |
 
+## Get an API key
+
+This example needs a CapMonster Cloud account and API key. Register and get the key on the [reCAPTCHA v2 solver page](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-selenium-recaptcha-v2&utm_content=cta). There you will also find pricing and the API description.
+
 ## Responsible use
 
 Use this code only on websites you own or are explicitly authorized to test and automate. Follow each website's terms of service and applicable law, and keep your API key private.
@@ -60,4 +67,4 @@ Use this code only on websites you own or are explicitly authorized to test and 
 ## Links
 
 - Python SDK: [CapMonster Cloud Python SDK](https://github.com/CapMonsterCloud/capmonster-python-captcha-solver)
-- reCAPTCHA v2 solving with CapMonster Cloud: [capmonster.cloud/en/recaptcha-v2](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-selenium-recaptcha-v2)
+- reCAPTCHA v2 solving with CapMonster Cloud: [capmonster.cloud/en/recaptcha-v2](https://capmonster.cloud/en/recaptcha-v2/?utm_source=github&utm_medium=repo-example&utm_campaign=python-selenium-recaptcha-v2&utm_content=links)
